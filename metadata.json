@@ -1,0 +1,6 @@
+{
+  "name": "ApexMentor AI",
+  "description": "Adaptive Multi-Agent Technical Interview Coach",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
